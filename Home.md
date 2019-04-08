@@ -40,4 +40,4 @@ dependencies {
 	}
 ```
 
-[lates version code](https://github.com/followthemoney1/PasswordEditText/releases)
+[![](https://jitpack.io/v/followthemoney1/PasswordEditText.svg)](https://jitpack.io/#followthemoney1/PasswordEditText)
